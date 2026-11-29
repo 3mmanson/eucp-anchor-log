@@ -1,0 +1,22 @@
+{
+  "format": "eucp-anchor/1",
+  "org_id": "2af935c7-d917-4bb0-b2cd-ca4792ccd6a8",
+  "generated_at": "2026-11-29T18:17:45.112Z",
+  "batch_sha256": "460a2b4316270f884d98355a68a422188f1610ef8828a001ad2437d8db54e509",
+  "entries": [
+    {
+      "check_id": "665cbae3-72b9-43ed-877e-7c07f42aca1a",
+      "control_code": "CTRL-SEC-06",
+      "evidence_sha256": "582390f2dd01c86dd6989f8454f0004737a25275fbaf338dd2a349601c36cba1",
+      "checked_at": "2026-11-29T18:17:43.224179+00:00",
+      "status": "PASS"
+    },
+    {
+      "check_id": "a6309729-7ace-4469-86cf-89ff16bb7722",
+      "control_code": "CTRL-GIT-02",
+      "evidence_sha256": "f3ac70a024f8f04c78285a0373e1b952e5222fa14ba1179b4397849ab0f10361",
+      "checked_at": "2026-11-29T18:17:43.224179+00:00",
+      "status": "PASS"
+    }
+  ]
+}
